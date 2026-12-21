@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" role="img" aria-label="Logo TRY OUT CPNS 2026">
+  <rect x="2" y="2" width="44" height="44" rx="11" fill="#801842"/>
+  <rect x="6" y="6" width="36" height="36" rx="8" fill="none" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="1.5"/>
+  <path d="M14 16H34V20H26V34H22V20H14V16Z" fill="#FFFFFF"/>
+  <circle cx="33" cy="31" r="5" fill="#FFFFFF"/>
+  <path d="M30.8 31L32.3 32.5L35.4 29.4" fill="none" stroke="#801842" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

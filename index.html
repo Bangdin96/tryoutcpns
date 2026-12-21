@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#801842">
+  <meta name="description" content="TRY OUT CPNS 2026 — Platform simulasi Computer Assisted Test (CAT) SKD CPNS 2026 dengan 10 paket ujian lengkap, 1.100 soal berkualitas, pembahasan mendalam, dan evaluasi kemampuan.">
+  <title>TRY OUT CPNS 2026 — Simulasi CAT SKD CPNS</title>
+  <link rel="icon" type="image/svg+xml" href="./assets/images/favicon.svg">
+  <link rel="manifest" href="./manifest.json">
+  <link rel="stylesheet" href="./assets/css/style.css?v=2">
+  <link rel="stylesheet" href="./assets/css/home.css">
+  <link rel="stylesheet" href="./assets/css/exam.css">
+  <link rel="stylesheet" href="./assets/css/result.css">
+  <link rel="stylesheet" href="./assets/css/responsive.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Langsung ke konten utama</a>
+
+  <!-- Storage Warning Banner (shown only if LocalStorage unavailable) -->
+  <div id="storage-warning-banner" class="system-banner system-banner--danger hidden" role="alert">
+    <div class="container system-banner__inner">
+      <span id="storage-warning-text">Penyimpanan lokal browser (LocalStorage) tidak tersedia. Progres ujian dan riwayat hasil tidak dapat disimpan permanen.</span>
+    </div>
+  </div>
+
+  <!-- Active Exam Recovery Banner (shown outside exam route if unfinished session exists) -->
+  <div id="active-session-banner" class="system-banner system-banner--warning hidden" role="status">
+    <div class="container system-banner__inner">
+      <span id="active-session-text">Anda memiliki sesi simulasi yang sedang berlangsung.</span>
+      <div class="system-banner__actions">
+        <a id="btn-resume-session" href="#/paket" class="btn btn--sm btn--primary">Lanjutkan Ujian</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Site Navigation Header (hidden during active CAT exam) -->
+  <header id="site-header" class="site-header">
+    <div class="container site-header__inner">
+      <a href="#/beranda" class="brand" aria-label="TRY OUT CPNS 2026 Beranda">
+        <img src="./assets/icons/logo.svg" alt="" class="brand__logo" width="38" height="38">
+        <div class="brand__text">
+          <span class="brand__name">TRY OUT CPNS</span>
+          <span class="brand__sub">Simulasi CAT SKD 2026</span>
+        </div>
+      </a>
+
+      <button type="button" id="mobile-nav-toggle" class="mobile-nav-toggle" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="main-nav">
+        <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+
+      <nav id="main-nav" class="main-nav" aria-label="Navigasi Utama">
+        <a href="#/beranda" class="nav-link" data-route="beranda">Beranda</a>
+        <a href="#/paket" class="nav-link" data-route="paket">Paket Soal</a>
+        <a href="#/panduan" class="nav-link" data-route="panduan">Panduan</a>
+        <a href="#/riwayat" class="nav-link" data-route="riwayat">Riwayat</a>
+        <a href="#/tentang" class="nav-link" data-route="tentang">Tentang</a>
+        <button type="button" class="nav-link nav-link--btn" data-open-disclaimer="true">Disclaimer</button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Application Viewport -->
+  <main id="main-content" class="main-content" tabindex="-1">
+    <div class="loading-screen">
+      <div class="spinner" aria-hidden="true"></div>
+      <p>Memuat aplikasi TRY OUT CPNS 2026...</p>
+    </div>
+  </main>
+
+  <!-- Site Footer (hidden during active CAT exam) -->
+  <footer id="site-footer" class="site-footer">
+    <div class="container site-footer__inner">
+      <div class="footer-col footer-col--brand">
+        <div class="brand brand--footer">
+          <img src="./assets/icons/logo.svg" alt="" class="brand__logo" width="34" height="34">
+          <div class="brand__text">
+            <span class="brand__name">TRY OUT CPNS 2026</span>
+            <span class="brand__sub">Persiapkan Diri, Taklukkan Seleksi CPNS.</span>
+          </div>
+        </div>
+        <p class="footer-desc">
+          Platform simulasi Computer Assisted Test (CAT) untuk membantu persiapan Seleksi Kompetensi Dasar (SKD) CPNS Tahun Anggaran 2026 secara mandiri dan gratis.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h3 class="footer-heading">Navigasi</h3>
+        <ul class="footer-links">
+          <li><a href="#/beranda">Beranda</a></li>
+          <li><a href="#/paket">10 Paket Soal SKD</a></li>
+          <li><a href="#/panduan">Panduan Ujian CAT</a></li>
+          <li><a href="#/riwayat">Riwayat &amp; Statistik</a></li>
+          <li><a href="#/tentang">Tentang &amp; Regulasi 2026</a></li>
+          <li><a href="#disclaimer" data-open-disclaimer="true">Disclaimer Aplikasi &amp; Soal</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3 class="footer-heading">Acuan Regulasi 2026</h3>
+        <ul class="footer-meta">
+          <li>PermenPANRB Nomor 18 Tahun 2026</li>
+          <li>KepmenPANRB Nomor 674 Tahun 2026</li>
+          <li>Komposisi: 30 TWK · 35 TIU · 45 TKP</li>
+          <li>Durasi Standar: 100 Menit (110 Soal)</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-disclaimer">
+      <p>
+        <strong>Disclaimer:</strong> Aplikasi ini merupakan platform simulasi belajar mandiri dan tidak terafiliasi dengan BKN maupun instansi pemerintah. Seluruh data progres dan riwayat tersimpan secara lokal pada browser perangkat Anda.
+      </p>
+      <p class="footer-copy">&copy; 2026 TRY OUT CPNS 2026. Dibangun sebagai aplikasi web statis untuk pembelajaran publik.</p>
+    </div>
+  </footer>
+
+  <!-- Reusable Accessible Modal Root -->
+  <div id="modal-root" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h3 id="modal-title" class="modal-title">Konfirmasi</h3>
+        <button type="button" id="modal-close-btn" class="modal-close" aria-label="Tutup dialog">&times;</button>
+      </div>
+      <div id="modal-body" class="modal-body"></div>
+      <div id="modal-footer" class="modal-footer"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notification Container -->
+  <div id="toast-container" class="toast-container" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- Application Scripts (ES6+ Modular Namespace, Zero Build Required, Relative Paths) -->
+  <script src="./assets/js/config.js"></script>
+  <script src="./assets/js/storage.js?v=2"></script>
+  <script src="./assets/js/validation.js"></script>
+  <script src="./assets/js/question-loader.js"></script>
+  <script src="./assets/js/scoring.js"></script>
+  <script src="./assets/js/timer.js"></script>
+  <script src="./assets/js/navigation.js"></script>
+  <script src="./assets/js/exam.js"></script>
+  <script src="./assets/js/result.js"></script>
+  <script src="./assets/js/review.js"></script>
+  <script src="./assets/js/statistics.js"></script>
+  <script src="./assets/js/history.js"></script>
+  <script src="./assets/js/router.js?v=2"></script>
+  <script src="./assets/js/app.js?v=3"></script>
+</body>
+</html>
